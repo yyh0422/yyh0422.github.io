@@ -34,10 +34,6 @@ menu:
       name: 关于
       url: /about/
       weight: 60
-    - identifier: radio
-      name: 收音机
-      url: /radio/
-      weight: 40
     - identifier: books
       name: 书架
       url: /books/
